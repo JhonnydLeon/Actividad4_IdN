@@ -1,0 +1,2209 @@
+[0m21:07:55.418704 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA8B0CDD30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA8AC645F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA8A4BB320>]}
+
+
+============================== 21:07:55.421636 | c44e1ef3-e848-44c1-83d9-6e58dafdb25a ==============================
+[0m21:07:55.421636 [info ] [MainThread]: Running with dbt=1.11.11
+[0m21:07:55.422612 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'invocation_command': 'dbt ', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'c:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m21:07:55.529018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c44e1ef3-e848-44c1-83d9-6e58dafdb25a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA8A81C3B0>]}
+[0m21:07:55.542858 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m21:07:55.544372 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m21:07:55.545357 [debug] [MainThread]: Command `cli deps` succeeded at 21:07:55.545357 after 0.22 seconds
+[0m21:07:55.545357 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA8A9939E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA8C6067E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FA8A765F40>]}
+[0m21:07:55.545357 [debug] [MainThread]: Flushing usage events
+[0m21:07:56.618369 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:11:28.852923 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001463CC1BDD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001463CA72060>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001463C979FA0>]}
+
+
+============================== 21:11:28.855857 | 76016f4c-95f8-4172-95e1-a53ebb6eaed1 ==============================
+[0m21:11:28.855857 [info ] [MainThread]: Running with dbt=1.11.11
+[0m21:11:28.855857 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m21:11:28.865659 [info ] [MainThread]: dbt version: 1.11.11
+[0m21:11:28.865659 [info ] [MainThread]: python version: 3.12.6
+[0m21:11:28.867164 [info ] [MainThread]: python path: C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\env\Scripts\python.exe
+[0m21:11:28.867164 [info ] [MainThread]: os info: Windows-11-10.0.22621-SP0
+[0m21:11:29.068909 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:11:29.068909 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:11:29.068909 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:11:29.143963 [info ] [MainThread]: Using profiles dir at C:\Users\PC\.dbt
+[0m21:11:29.143963 [info ] [MainThread]: Using profiles.yml file at C:\Users\PC\.dbt\profiles.yml
+[0m21:11:29.144938 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\dbt_project.yml
+[0m21:11:29.144938 [info ] [MainThread]: adapter type: snowflake
+[0m21:11:29.145914 [info ] [MainThread]: adapter version: 1.11.5
+[0m21:11:29.204744 [info ] [MainThread]: Configuration:
+[0m21:11:29.205721 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:11:29.205721 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:11:29.205721 [info ] [MainThread]: Required dependencies:
+[0m21:11:29.205721 [debug] [MainThread]: Executing "git --help"
+[0m21:11:29.237200 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:11:29.238183 [debug] [MainThread]: STDERR: "b''"
+[0m21:11:29.238183 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:11:29.238183 [info ] [MainThread]: Connection:
+[0m21:11:29.239160 [info ] [MainThread]:   account: URSLSUP-CP77444
+[0m21:11:29.239160 [info ] [MainThread]:   user: Jhonny
+[0m21:11:29.239160 [info ] [MainThread]:   database: DB_VENTAS
+[0m21:11:29.239160 [info ] [MainThread]:   warehouse: WH_ACTIVIDAD4
+[0m21:11:29.240136 [info ] [MainThread]:   role: SYSADMIN
+[0m21:11:29.240136 [info ] [MainThread]:   schema: STAGING
+[0m21:11:29.240136 [info ] [MainThread]:   authenticator: None
+[0m21:11:29.241113 [info ] [MainThread]:   oauth_client_id: None
+[0m21:11:29.241113 [info ] [MainThread]:   query_tag: None
+[0m21:11:29.241113 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:11:29.241113 [info ] [MainThread]:   host: None
+[0m21:11:29.242091 [info ] [MainThread]:   port: None
+[0m21:11:29.242091 [info ] [MainThread]:   proxy_host: None
+[0m21:11:29.242091 [info ] [MainThread]:   proxy_port: None
+[0m21:11:29.242091 [info ] [MainThread]:   protocol: None
+[0m21:11:29.242091 [info ] [MainThread]:   connect_retries: 1
+[0m21:11:29.243067 [info ] [MainThread]:   connect_timeout: None
+[0m21:11:29.243067 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:11:29.243067 [info ] [MainThread]:   retry_all: False
+[0m21:11:29.243067 [info ] [MainThread]:   insecure_mode: False
+[0m21:11:29.244043 [info ] [MainThread]:   reuse_connections: True
+[0m21:11:29.244043 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:11:29.244043 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m21:11:29.245020 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m21:11:29.528144 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:11:29.581083 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:11:29.581083 [debug] [MainThread]: On debug: select 1 as id
+[0m21:11:29.581083 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:11:33.472161 [debug] [MainThread]: SQL status: SUCCESS 1 in 3.891 seconds
+[0m21:11:33.473137 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:11:33.473137 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:11:33.474116 [debug] [MainThread]: Command `dbt debug` succeeded at 21:11:33.474116 after 4.74 seconds
+[0m21:11:33.474116 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:11:33.474116 [debug] [MainThread]: On debug: Close
+[0m21:11:33.774011 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001463E7D5640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001463F486960>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001463E422090>]}
+[0m21:11:33.774994 [debug] [MainThread]: Flushing usage events
+[0m21:11:34.456876 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:26:49.456502 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F015900EF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F01598FCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0144FC4A0>]}
+
+
+============================== 21:26:49.459510 | 15003d55-0020-48d0-b88b-a3db0f76422f ==============================
+[0m21:26:49.459510 [info ] [MainThread]: Running with dbt=1.11.11
+[0m21:26:49.459510 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt ', 'use_experimental_parser': 'False', 'log_path': 'c:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m21:26:49.567826 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '15003d55-0020-48d0-b88b-a3db0f76422f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F015475DC0>]}
+[0m21:26:49.585817 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m21:26:49.586798 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m21:26:49.587774 [debug] [MainThread]: Command `cli deps` succeeded at 21:26:49.587774 after 0.22 seconds
+[0m21:26:49.587774 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F012150050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F015935A00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F0171FD0D0>]}
+[0m21:26:49.587774 [debug] [MainThread]: Flushing usage events
+[0m21:26:50.505691 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:28:39.827229 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE71E26AB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE745521E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE74C4C290>]}
+
+
+============================== 21:28:39.829181 | a7885f16-25f7-498f-8ecf-a2edea47d8f9 ==============================
+[0m21:28:39.829181 [info ] [MainThread]: Running with dbt=1.11.11
+[0m21:28:39.830184 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m21:28:39.840041 [info ] [MainThread]: dbt version: 1.11.11
+[0m21:28:39.840041 [info ] [MainThread]: python version: 3.12.6
+[0m21:28:39.841043 [info ] [MainThread]: python path: C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\env\Scripts\python.exe
+[0m21:28:39.841043 [info ] [MainThread]: os info: Windows-11-10.0.22621-SP0
+[0m21:28:40.041440 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m21:28:40.041440 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m21:28:40.042416 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m21:28:40.119801 [info ] [MainThread]: Using profiles dir at C:\Users\PC\.dbt
+[0m21:28:40.120775 [info ] [MainThread]: Using profiles.yml file at C:\Users\PC\.dbt\profiles.yml
+[0m21:28:40.120775 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\dbt_project.yml
+[0m21:28:40.121754 [info ] [MainThread]: adapter type: snowflake
+[0m21:28:40.121754 [info ] [MainThread]: adapter version: 1.11.5
+[0m21:28:40.183415 [info ] [MainThread]: Configuration:
+[0m21:28:40.183415 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:28:40.184918 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:28:40.184918 [info ] [MainThread]: Required dependencies:
+[0m21:28:40.184918 [debug] [MainThread]: Executing "git --help"
+[0m21:28:40.213271 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:28:40.213271 [debug] [MainThread]: STDERR: "b''"
+[0m21:28:40.213271 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:28:40.213271 [info ] [MainThread]: Connection:
+[0m21:28:40.214799 [info ] [MainThread]:   account: URSLSUP-CP77444
+[0m21:28:40.214799 [info ] [MainThread]:   user: Jhonny
+[0m21:28:40.214799 [info ] [MainThread]:   database: DB_VENTAS
+[0m21:28:40.214799 [info ] [MainThread]:   warehouse: WH_ACTIVIDAD4
+[0m21:28:40.214799 [info ] [MainThread]:   role: SYSADMIN
+[0m21:28:40.216323 [info ] [MainThread]:   schema: STAGING
+[0m21:28:40.216323 [info ] [MainThread]:   authenticator: None
+[0m21:28:40.216323 [info ] [MainThread]:   oauth_client_id: None
+[0m21:28:40.216323 [info ] [MainThread]:   query_tag: None
+[0m21:28:40.217306 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:28:40.217306 [info ] [MainThread]:   host: None
+[0m21:28:40.217306 [info ] [MainThread]:   port: None
+[0m21:28:40.217306 [info ] [MainThread]:   proxy_host: None
+[0m21:28:40.217306 [info ] [MainThread]:   proxy_port: None
+[0m21:28:40.217306 [info ] [MainThread]:   protocol: None
+[0m21:28:40.217306 [info ] [MainThread]:   connect_retries: 1
+[0m21:28:40.218860 [info ] [MainThread]:   connect_timeout: None
+[0m21:28:40.218860 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:28:40.218860 [info ] [MainThread]:   retry_all: False
+[0m21:28:40.219842 [info ] [MainThread]:   insecure_mode: False
+[0m21:28:40.219842 [info ] [MainThread]:   reuse_connections: True
+[0m21:28:40.219842 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:28:40.219842 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m21:28:40.220822 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m21:28:40.441742 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:28:40.486854 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:28:40.487860 [debug] [MainThread]: On debug: select 1 as id
+[0m21:28:40.487860 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:28:41.981620 [debug] [MainThread]: SQL status: SUCCESS 1 in 1.494 seconds
+[0m21:28:41.983129 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:28:41.983129 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:28:41.984113 [debug] [MainThread]: Command `dbt debug` succeeded at 21:28:41.984113 after 2.24 seconds
+[0m21:28:41.984113 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:28:41.984113 [debug] [MainThread]: On debug: Close
+[0m21:28:42.257025 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE764ABE90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE76509310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FE77567BC0>]}
+[0m21:28:42.258011 [debug] [MainThread]: Flushing usage events
+[0m21:28:43.154573 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:28:11.718102 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000178FA3B5D30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000178F64F0860>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000178F7A9A3C0>]}
+
+
+============================== 13:28:11.721566 | 902246f2-5c9a-40bd-b184-b68c32f60b13 ==============================
+[0m13:28:11.721566 [info ] [MainThread]: Running with dbt=1.11.11
+[0m13:28:11.721566 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt ', 'use_experimental_parser': 'False', 'log_path': 'c:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m13:28:11.806925 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '902246f2-5c9a-40bd-b184-b68c32f60b13', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000178F93AE570>]}
+[0m13:28:11.824313 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m13:28:11.825319 [info ] [MainThread]: Warning: No packages were found in packages.yml
+[0m13:28:11.826302 [debug] [MainThread]: Command `cli deps` succeeded at 13:28:11.826302 after 0.20 seconds
+[0m13:28:11.826302 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000178F9DE9C40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000178F9FD0470>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000178F9FD28A0>]}
+[0m13:28:11.826302 [debug] [MainThread]: Flushing usage events
+[0m13:28:12.749590 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:35:23.850367 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9B353200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9A07B710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9A07A5A0>]}
+
+
+============================== 14:35:23.855247 | f3a46246-502b-4699-adbe-2bbe8cb109d0 ==============================
+[0m14:35:23.855247 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:35:23.855247 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m14:35:24.203039 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:35:24.204015 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:35:24.204015 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:35:24.385342 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9DD68500>]}
+[0m14:35:24.425724 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9D93BD40>]}
+[0m14:35:24.427767 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m14:35:24.673719 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m14:35:24.764727 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:35:24.764727 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:35:24.764727 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:35:24.789465 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9DF5FD40>]}
+[0m14:35:24.847125 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:35:24.849602 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:35:24.860382 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9E3FE030>]}
+[0m14:35:24.861360 [info ] [MainThread]: Found 9 models, 13 data tests, 3 sources, 536 macros
+[0m14:35:24.861360 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9CC24230>]}
+[0m14:35:24.863313 [info ] [MainThread]: 
+[0m14:35:24.863313 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:35:24.863313 [info ] [MainThread]: 
+[0m14:35:24.864290 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:35:24.867247 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DB_VENTAS'
+[0m14:35:24.953502 [debug] [ThreadPool]: Using snowflake connection "list_DB_VENTAS"
+[0m14:35:24.953502 [debug] [ThreadPool]: On list_DB_VENTAS: show terse schemas in database DB_VENTAS
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "list_DB_VENTAS"} */
+[0m14:35:24.953502 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:35:29.053767 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 4.101 seconds
+[0m14:35:29.056251 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DB_VENTAS_STAGING'
+[0m14:35:29.064165 [debug] [ThreadPool]: Using snowflake connection "list_DB_VENTAS_STAGING"
+[0m14:35:29.065143 [debug] [ThreadPool]: On list_DB_VENTAS_STAGING: show objects in DB_VENTAS.STAGING
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "list_DB_VENTAS_STAGING"} */;
+[0m14:35:29.065143 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:35:29.998365 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.934 seconds
+[0m14:35:30.000320 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB98707B30>]}
+[0m14:35:30.007217 [debug] [Thread-2 (]: Began running node model.actividad04_dw.my_first_dbt_model
+[0m14:35:30.008199 [info ] [Thread-2 (]: 1 of 9 START sql table model STAGING.my_first_dbt_model ........................ [RUN]
+[0m14:35:30.008199 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.actividad04_dw.my_first_dbt_model'
+[0m14:35:30.008199 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.my_first_dbt_model
+[0m14:35:30.013081 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.my_first_dbt_model"
+[0m14:35:30.014586 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.my_first_dbt_model
+[0m14:35:30.033257 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.my_first_dbt_model"
+[0m14:35:30.035208 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.my_first_dbt_model"
+[0m14:35:30.035208 [debug] [Thread-2 (]: On model.actividad04_dw.my_first_dbt_model: create or replace transient table DB_VENTAS.STAGING.my_first_dbt_model
+    
+    
+    
+    as (/*
+    Welcome to your first dbt model!
+    Did you know that you can also configure models directly within SQL files?
+    This will override configurations stated in dbt_project.yml
+
+    Try changing "table" to "view" below
+*/
+
+
+
+with source_data as (
+
+    select 1 as id
+    union all
+    select null as id
+
+)
+
+select *
+from source_data
+
+/*
+    Uncomment the line below to remove records with null `id` values
+*/
+
+-- where id is not null
+    )
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.my_first_dbt_model"} */;
+[0m14:35:30.035208 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:35:31.614423 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c4bddb-0001-6894-0001-3dd2000340ca
+[0m14:35:31.615406 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 003001 (42501): SQL access control error:
+Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE TABLE granted on SCHEMA DB_VENTAS.STAGING.
+[0m14:35:31.619898 [debug] [Thread-2 (]: Database Error in model my_first_dbt_model (models\example\my_first_dbt_model.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE TABLE granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\example\my_first_dbt_model.sql
+[0m14:35:31.621856 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9E9F2B70>]}
+[0m14:35:31.622832 [error] [Thread-2 (]: 1 of 9 ERROR creating sql table model STAGING.my_first_dbt_model ............... [[31mERROR[0m in 1.61s]
+[0m14:35:31.622832 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.my_first_dbt_model
+[0m14:35:31.622832 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_clientes
+[0m14:35:31.623811 [debug] [Thread-5 (]: Marking all children of 'model.actividad04_dw.my_first_dbt_model' to be skipped because of status 'error'.  Reason: Database Error in model my_first_dbt_model (models\example\my_first_dbt_model.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE TABLE granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\example\my_first_dbt_model.sql.
+[0m14:35:31.623811 [info ] [Thread-2 (]: 2 of 9 START sql view model STAGING.stg_clientes ............................... [RUN]
+[0m14:35:31.624814 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.my_first_dbt_model, now model.actividad04_dw.stg_clientes)
+[0m14:35:31.625798 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_clientes
+[0m14:35:31.627827 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_clientes"
+[0m14:35:31.628812 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_clientes
+[0m14:35:31.645536 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.stg_clientes"
+[0m14:35:31.646512 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.stg_clientes"
+[0m14:35:31.646512 [debug] [Thread-2 (]: On model.actividad04_dw.stg_clientes: create or replace   view DB_VENTAS.STAGING.stg_clientes
+  
+  
+  
+  
+  as (
+    WITH source AS (
+    SELECT * FROM DB_VENTAS.RAW.raw_clientes
+)
+SELECT
+    cliente_id,
+    TRIM(nombre)   AS nombre_cliente,
+    TRIM(ciudad)   AS ciudad,
+    TRIM(segmento) AS segmento
+FROM source
+WHERE cliente_id IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.stg_clientes"} */;
+[0m14:35:31.830790 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c4bddb-0001-688e-0001-3dd20003600a
+[0m14:35:31.830790 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 003001 (42501): SQL access control error:
+Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+[0m14:35:31.832744 [debug] [Thread-2 (]: Database Error in model stg_clientes (models\staging\stg_clientes.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\staging\stg_clientes.sql
+[0m14:35:31.833720 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9FB36390>]}
+[0m14:35:31.833720 [error] [Thread-2 (]: 2 of 9 ERROR creating sql view model STAGING.stg_clientes ...................... [[31mERROR[0m in 0.21s]
+[0m14:35:31.833720 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_clientes
+[0m14:35:31.834697 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_productos
+[0m14:35:31.834697 [debug] [Thread-5 (]: Marking all children of 'model.actividad04_dw.stg_clientes' to be skipped because of status 'error'.  Reason: Database Error in model stg_clientes (models\staging\stg_clientes.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\staging\stg_clientes.sql.
+[0m14:35:31.834697 [info ] [Thread-2 (]: 3 of 9 START sql view model STAGING.stg_productos .............................. [RUN]
+[0m14:35:31.835675 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_clientes, now model.actividad04_dw.stg_productos)
+[0m14:35:31.835675 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_productos
+[0m14:35:31.838640 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_productos"
+[0m14:35:31.839615 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_productos
+[0m14:35:31.842546 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.stg_productos"
+[0m14:35:31.843523 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.stg_productos"
+[0m14:35:31.843523 [debug] [Thread-2 (]: On model.actividad04_dw.stg_productos: create or replace   view DB_VENTAS.STAGING.stg_productos
+  
+  
+  
+  
+  as (
+    WITH source AS (
+    SELECT * FROM DB_VENTAS.RAW.raw_productos
+)
+SELECT
+    producto_id,
+    TRIM(nombre)    AS nombre_producto,
+    TRIM(categoria) AS categoria,
+    precio_unitario
+FROM source
+WHERE producto_id IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.stg_productos"} */;
+[0m14:35:32.024665 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c4bddb-0001-6889-0001-3dd2000330ae
+[0m14:35:32.025642 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 003001 (42501): SQL access control error:
+Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+[0m14:35:32.027622 [debug] [Thread-2 (]: Database Error in model stg_productos (models\staging\stg_productos.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\staging\stg_productos.sql
+[0m14:35:32.027622 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9EAAF290>]}
+[0m14:35:32.028604 [error] [Thread-2 (]: 3 of 9 ERROR creating sql view model STAGING.stg_productos ..................... [[31mERROR[0m in 0.19s]
+[0m14:35:32.028604 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_productos
+[0m14:35:32.028604 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_ventas
+[0m14:35:32.029584 [debug] [Thread-5 (]: Marking all children of 'model.actividad04_dw.stg_productos' to be skipped because of status 'error'.  Reason: Database Error in model stg_productos (models\staging\stg_productos.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\staging\stg_productos.sql.
+[0m14:35:32.029584 [info ] [Thread-2 (]: 4 of 9 START sql view model STAGING.stg_ventas ................................. [RUN]
+[0m14:35:32.030562 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_productos, now model.actividad04_dw.stg_ventas)
+[0m14:35:32.030562 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_ventas
+[0m14:35:32.032515 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_ventas"
+[0m14:35:32.034466 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_ventas
+[0m14:35:32.035444 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.stg_ventas"
+[0m14:35:32.037425 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.stg_ventas"
+[0m14:35:32.037954 [debug] [Thread-2 (]: On model.actividad04_dw.stg_ventas: create or replace   view DB_VENTAS.STAGING.stg_ventas
+  
+  
+  
+  
+  as (
+    WITH source AS (
+    SELECT * FROM DB_VENTAS.RAW.raw_ventas
+)
+SELECT
+    venta_id,
+    cliente_id,
+    producto_id,
+    cantidad,
+    fecha,
+    descuento
+FROM source
+WHERE venta_id IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.stg_ventas"} */;
+[0m14:35:32.195595 [debug] [Thread-2 (]: Snowflake adapter: Snowflake query id: 01c4bddb-0001-6894-0001-3dd2000340ce
+[0m14:35:32.195595 [debug] [Thread-2 (]: Snowflake adapter: Snowflake error: 003001 (42501): SQL access control error:
+Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+[0m14:35:32.197577 [debug] [Thread-2 (]: Database Error in model stg_ventas (models\staging\stg_ventas.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\staging\stg_ventas.sql
+[0m14:35:32.198558 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'f3a46246-502b-4699-adbe-2bbe8cb109d0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9FB4BD70>]}
+[0m14:35:32.198558 [error] [Thread-2 (]: 4 of 9 ERROR creating sql view model STAGING.stg_ventas ........................ [[31mERROR[0m in 0.17s]
+[0m14:35:32.199540 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_ventas
+[0m14:35:32.199540 [debug] [Thread-2 (]: Began running node model.actividad04_dw.my_second_dbt_model
+[0m14:35:32.199540 [debug] [Thread-5 (]: Marking all children of 'model.actividad04_dw.stg_ventas' to be skipped because of status 'error'.  Reason: Database Error in model stg_ventas (models\staging\stg_ventas.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\staging\stg_ventas.sql.
+[0m14:35:32.200517 [info ] [Thread-2 (]: 5 of 9 SKIP relation STAGING.my_second_dbt_model ............................... [[33mSKIP[0m]
+[0m14:35:32.200517 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.my_second_dbt_model
+[0m14:35:32.201493 [debug] [Thread-2 (]: Began running node model.actividad04_dw.dim_clientes
+[0m14:35:32.201493 [info ] [Thread-2 (]: 6 of 9 SKIP relation STAGING.dim_clientes ...................................... [[33mSKIP[0m]
+[0m14:35:32.201493 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.dim_clientes
+[0m14:35:32.201493 [debug] [Thread-2 (]: Began running node model.actividad04_dw.dim_productos
+[0m14:35:32.202470 [info ] [Thread-2 (]: 7 of 9 SKIP relation STAGING.dim_productos ..................................... [[33mSKIP[0m]
+[0m14:35:32.202470 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.dim_productos
+[0m14:35:32.202470 [debug] [Thread-2 (]: Began running node model.actividad04_dw.int_ventas_detalle
+[0m14:35:32.203447 [info ] [Thread-2 (]: 8 of 9 SKIP relation STAGING.int_ventas_detalle ................................ [[33mSKIP[0m]
+[0m14:35:32.203447 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.int_ventas_detalle
+[0m14:35:32.203447 [debug] [Thread-2 (]: Began running node model.actividad04_dw.fct_ventas
+[0m14:35:32.204423 [info ] [Thread-2 (]: 9 of 9 SKIP relation STAGING.fct_ventas ........................................ [[33mSKIP[0m]
+[0m14:35:32.204423 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.fct_ventas
+[0m14:35:32.205406 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:35:32.205406 [debug] [MainThread]: Connection 'list_DB_VENTAS' was left open.
+[0m14:35:32.206374 [debug] [MainThread]: On list_DB_VENTAS: Close
+[0m14:35:32.468054 [debug] [MainThread]: Connection 'list_DB_VENTAS_STAGING' was left open.
+[0m14:35:32.469035 [debug] [MainThread]: On list_DB_VENTAS_STAGING: Close
+[0m14:35:32.747682 [debug] [MainThread]: Connection 'model.actividad04_dw.stg_ventas' was left open.
+[0m14:35:32.747682 [debug] [MainThread]: On model.actividad04_dw.stg_ventas: Close
+[0m14:35:33.025231 [info ] [MainThread]: 
+[0m14:35:33.025231 [info ] [MainThread]: Finished running 1 table model, 8 view models in 0 hours 0 minutes and 8.16 seconds (8.16s).
+[0m14:35:33.026206 [debug] [MainThread]: Command end result
+[0m14:35:33.046902 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:35:33.048921 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:35:33.052830 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\run_results.json
+[0m14:35:33.052830 [info ] [MainThread]: 
+[0m14:35:33.053801 [info ] [MainThread]: [31mCompleted with 4 errors, 0 partial successes, and 0 warnings:[0m
+[0m14:35:33.053801 [info ] [MainThread]: 
+[0m14:35:33.053801 [error] [MainThread]: [31mFailure in model my_first_dbt_model (models\example\my_first_dbt_model.sql)[0m
+[0m14:35:33.054778 [error] [MainThread]:   Database Error in model my_first_dbt_model (models\example\my_first_dbt_model.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE TABLE granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\example\my_first_dbt_model.sql
+[0m14:35:33.054778 [info ] [MainThread]: 
+[0m14:35:33.054778 [info ] [MainThread]:   compiled code at target\compiled\actividad04_dw\models\example\my_first_dbt_model.sql
+[0m14:35:33.055753 [info ] [MainThread]: 
+[0m14:35:33.055753 [error] [MainThread]: [31mFailure in model stg_clientes (models\staging\stg_clientes.sql)[0m
+[0m14:35:33.055753 [error] [MainThread]:   Database Error in model stg_clientes (models\staging\stg_clientes.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\staging\stg_clientes.sql
+[0m14:35:33.056730 [info ] [MainThread]: 
+[0m14:35:33.056730 [info ] [MainThread]:   compiled code at target\compiled\actividad04_dw\models\staging\stg_clientes.sql
+[0m14:35:33.056730 [info ] [MainThread]: 
+[0m14:35:33.057734 [error] [MainThread]: [31mFailure in model stg_productos (models\staging\stg_productos.sql)[0m
+[0m14:35:33.057734 [error] [MainThread]:   Database Error in model stg_productos (models\staging\stg_productos.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\staging\stg_productos.sql
+[0m14:35:33.057734 [info ] [MainThread]: 
+[0m14:35:33.057734 [info ] [MainThread]:   compiled code at target\compiled\actividad04_dw\models\staging\stg_productos.sql
+[0m14:35:33.058717 [info ] [MainThread]: 
+[0m14:35:33.058717 [error] [MainThread]: [31mFailure in model stg_ventas (models\staging\stg_ventas.sql)[0m
+[0m14:35:33.058717 [error] [MainThread]:   Database Error in model stg_ventas (models\staging\stg_ventas.sql)
+  003001 (42501): SQL access control error:
+  Insufficient privileges to operate on schema 'STAGING'. Your primary role SYSADMIN must have CREATE VIEW granted on SCHEMA DB_VENTAS.STAGING.
+  compiled code at target\run\actividad04_dw\models\staging\stg_ventas.sql
+[0m14:35:33.059693 [info ] [MainThread]: 
+[0m14:35:33.059693 [info ] [MainThread]:   compiled code at target\compiled\actividad04_dw\models\staging\stg_ventas.sql
+[0m14:35:33.059693 [info ] [MainThread]: 
+[0m14:35:33.060669 [info ] [MainThread]: Done. PASS=0 WARN=0 ERROR=4 SKIP=5 NO-OP=0 TOTAL=9
+[0m14:35:33.060669 [debug] [MainThread]: Command `dbt run` failed at 14:35:33.060669 after 9.31 seconds
+[0m14:35:33.061647 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9B507B30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB9AD58D40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DB97C230B0>]}
+[0m14:35:33.061647 [debug] [MainThread]: Flushing usage events
+[0m14:35:34.163114 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:38:14.856977 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C595D5190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C56DA6AE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C564AAD80>]}
+
+
+============================== 14:38:14.859941 | c81c209c-6573-4581-8dcc-62d34d2f09b5 ==============================
+[0m14:38:14.859941 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:38:14.860445 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m14:38:15.082457 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:38:15.083433 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:38:15.083433 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:38:15.240682 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5C63E210>]}
+[0m14:38:15.277539 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5BAC0B30>]}
+[0m14:38:15.277539 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m14:38:15.506610 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m14:38:15.592603 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:38:15.592603 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:38:15.592603 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:38:15.596508 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.actividad04_dw.example
+[0m14:38:15.618558 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5C843740>]}
+[0m14:38:15.671492 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:38:15.673445 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:38:15.680311 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5CB1A330>]}
+[0m14:38:15.680311 [info ] [MainThread]: Found 7 models, 9 data tests, 3 sources, 536 macros
+[0m14:38:15.681292 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5CB1BD10>]}
+[0m14:38:15.682272 [info ] [MainThread]: 
+[0m14:38:15.682272 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:38:15.683248 [info ] [MainThread]: 
+[0m14:38:15.683248 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:38:15.686176 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DB_VENTAS'
+[0m14:38:15.748476 [debug] [ThreadPool]: Using snowflake connection "list_DB_VENTAS"
+[0m14:38:15.749455 [debug] [ThreadPool]: On list_DB_VENTAS: show terse schemas in database DB_VENTAS
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "list_DB_VENTAS"} */
+[0m14:38:15.749455 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:38:17.442213 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 1.693 seconds
+[0m14:38:17.444174 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DB_VENTAS_STAGING'
+[0m14:38:17.451578 [debug] [ThreadPool]: Using snowflake connection "list_DB_VENTAS_STAGING"
+[0m14:38:17.451578 [debug] [ThreadPool]: On list_DB_VENTAS_STAGING: show objects in DB_VENTAS.STAGING
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "list_DB_VENTAS_STAGING"} */;
+[0m14:38:17.451578 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:38:18.869795 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 1.418 seconds
+[0m14:38:18.870801 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5C614530>]}
+[0m14:38:18.872761 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_clientes
+[0m14:38:18.873766 [info ] [Thread-2 (]: 1 of 7 START sql view model STAGING.stg_clientes ............................... [RUN]
+[0m14:38:18.873766 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.actividad04_dw.stg_clientes'
+[0m14:38:18.873766 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_clientes
+[0m14:38:18.879233 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_clientes"
+[0m14:38:18.879233 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_clientes
+[0m14:38:18.898353 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.stg_clientes"
+[0m14:38:18.899857 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.stg_clientes"
+[0m14:38:18.899857 [debug] [Thread-2 (]: On model.actividad04_dw.stg_clientes: create or replace   view DB_VENTAS.STAGING.stg_clientes
+  
+  
+  
+  
+  as (
+    WITH source AS (
+    SELECT * FROM DB_VENTAS.RAW.raw_clientes
+)
+SELECT
+    cliente_id,
+    TRIM(nombre)   AS nombre_cliente,
+    TRIM(ciudad)   AS ciudad,
+    TRIM(segmento) AS segmento
+FROM source
+WHERE cliente_id IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.stg_clientes"} */;
+[0m14:38:18.900382 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:38:19.725243 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.825 seconds
+[0m14:38:19.743736 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C56F8B470>]}
+[0m14:38:19.743736 [info ] [Thread-2 (]: 1 of 7 OK created sql view model STAGING.stg_clientes .......................... [[32mSUCCESS 1[0m in 0.87s]
+[0m14:38:19.744709 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_clientes
+[0m14:38:19.744709 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_productos
+[0m14:38:19.745687 [info ] [Thread-2 (]: 2 of 7 START sql view model STAGING.stg_productos .............................. [RUN]
+[0m14:38:19.745687 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_clientes, now model.actividad04_dw.stg_productos)
+[0m14:38:19.745687 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_productos
+[0m14:38:19.748174 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_productos"
+[0m14:38:19.749153 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_productos
+[0m14:38:19.751406 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.stg_productos"
+[0m14:38:19.751406 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.stg_productos"
+[0m14:38:19.751406 [debug] [Thread-2 (]: On model.actividad04_dw.stg_productos: create or replace   view DB_VENTAS.STAGING.stg_productos
+  
+  
+  
+  
+  as (
+    WITH source AS (
+    SELECT * FROM DB_VENTAS.RAW.raw_productos
+)
+SELECT
+    producto_id,
+    TRIM(nombre)    AS nombre_producto,
+    TRIM(categoria) AS categoria,
+    precio_unitario
+FROM source
+WHERE producto_id IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.stg_productos"} */;
+[0m14:38:20.068205 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.316 seconds
+[0m14:38:20.070689 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5E3CB5C0>]}
+[0m14:38:20.071672 [info ] [Thread-2 (]: 2 of 7 OK created sql view model STAGING.stg_productos ......................... [[32mSUCCESS 1[0m in 0.33s]
+[0m14:38:20.071672 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_productos
+[0m14:38:20.072650 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_ventas
+[0m14:38:20.072650 [info ] [Thread-2 (]: 3 of 7 START sql view model STAGING.stg_ventas ................................. [RUN]
+[0m14:38:20.072650 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_productos, now model.actividad04_dw.stg_ventas)
+[0m14:38:20.073626 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_ventas
+[0m14:38:20.075608 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_ventas"
+[0m14:38:20.075608 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_ventas
+[0m14:38:20.077567 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.stg_ventas"
+[0m14:38:20.078543 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.stg_ventas"
+[0m14:38:20.078543 [debug] [Thread-2 (]: On model.actividad04_dw.stg_ventas: create or replace   view DB_VENTAS.STAGING.stg_ventas
+  
+  
+  
+  
+  as (
+    WITH source AS (
+    SELECT * FROM DB_VENTAS.RAW.raw_ventas
+)
+SELECT
+    venta_id,
+    cliente_id,
+    producto_id,
+    cantidad,
+    fecha,
+    descuento
+FROM source
+WHERE venta_id IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.stg_ventas"} */;
+[0m14:38:20.374965 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.296 seconds
+[0m14:38:20.375940 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5E361430>]}
+[0m14:38:20.376917 [info ] [Thread-2 (]: 3 of 7 OK created sql view model STAGING.stg_ventas ............................ [[32mSUCCESS 1[0m in 0.30s]
+[0m14:38:20.376917 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_ventas
+[0m14:38:20.376917 [debug] [Thread-2 (]: Began running node model.actividad04_dw.dim_clientes
+[0m14:38:20.377894 [info ] [Thread-2 (]: 4 of 7 START sql view model STAGING.dim_clientes ............................... [RUN]
+[0m14:38:20.377894 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_ventas, now model.actividad04_dw.dim_clientes)
+[0m14:38:20.377894 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.dim_clientes
+[0m14:38:20.380424 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.dim_clientes"
+[0m14:38:20.381406 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.dim_clientes
+[0m14:38:20.383359 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.dim_clientes"
+[0m14:38:20.384363 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.dim_clientes"
+[0m14:38:20.384363 [debug] [Thread-2 (]: On model.actividad04_dw.dim_clientes: create or replace   view DB_VENTAS.STAGING.dim_clientes
+  
+  
+  
+  
+  as (
+    SELECT
+    cliente_id,
+    nombre_cliente,
+    ciudad,
+    segmento
+FROM DB_VENTAS.STAGING.stg_clientes
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.dim_clientes"} */;
+[0m14:38:20.863457 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.479 seconds
+[0m14:38:20.864962 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5E295400>]}
+[0m14:38:20.865947 [info ] [Thread-2 (]: 4 of 7 OK created sql view model STAGING.dim_clientes .......................... [[32mSUCCESS 1[0m in 0.49s]
+[0m14:38:20.865947 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.dim_clientes
+[0m14:38:20.865947 [debug] [Thread-2 (]: Began running node model.actividad04_dw.dim_productos
+[0m14:38:20.866922 [info ] [Thread-2 (]: 5 of 7 START sql view model STAGING.dim_productos .............................. [RUN]
+[0m14:38:20.866922 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.dim_clientes, now model.actividad04_dw.dim_productos)
+[0m14:38:20.866922 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.dim_productos
+[0m14:38:20.868873 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.dim_productos"
+[0m14:38:20.870378 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.dim_productos
+[0m14:38:20.872339 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.dim_productos"
+[0m14:38:20.873316 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.dim_productos"
+[0m14:38:20.873316 [debug] [Thread-2 (]: On model.actividad04_dw.dim_productos: create or replace   view DB_VENTAS.STAGING.dim_productos
+  
+  
+  
+  
+  as (
+    SELECT
+    producto_id,
+    nombre_producto,
+    categoria,
+    precio_unitario
+FROM DB_VENTAS.STAGING.stg_productos
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.dim_productos"} */;
+[0m14:38:21.300507 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.427 seconds
+[0m14:38:21.301490 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5E3E42F0>]}
+[0m14:38:21.302996 [info ] [Thread-2 (]: 5 of 7 OK created sql view model STAGING.dim_productos ......................... [[32mSUCCESS 1[0m in 0.43s]
+[0m14:38:21.302996 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.dim_productos
+[0m14:38:21.302996 [debug] [Thread-2 (]: Began running node model.actividad04_dw.int_ventas_detalle
+[0m14:38:21.303981 [info ] [Thread-2 (]: 6 of 7 START sql view model STAGING.int_ventas_detalle ......................... [RUN]
+[0m14:38:21.303981 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.dim_productos, now model.actividad04_dw.int_ventas_detalle)
+[0m14:38:21.303981 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.int_ventas_detalle
+[0m14:38:21.305932 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.int_ventas_detalle"
+[0m14:38:21.306911 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.int_ventas_detalle
+[0m14:38:21.309432 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.int_ventas_detalle"
+[0m14:38:21.310438 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.int_ventas_detalle"
+[0m14:38:21.310438 [debug] [Thread-2 (]: On model.actividad04_dw.int_ventas_detalle: create or replace   view DB_VENTAS.STAGING.int_ventas_detalle
+  
+  
+  
+  
+  as (
+    WITH ventas AS (
+    SELECT * FROM DB_VENTAS.STAGING.stg_ventas
+),
+productos AS (
+    SELECT * FROM DB_VENTAS.STAGING.stg_productos
+)
+SELECT
+    v.venta_id,
+    v.cliente_id,
+    v.producto_id,
+    v.cantidad,
+    v.fecha,
+    v.descuento,
+    p.nombre_producto,
+    p.categoria,
+    p.precio_unitario,
+    ROUND(v.cantidad * p.precio_unitario * (1 - v.descuento), 2) AS monto_neto
+FROM ventas v
+LEFT JOIN productos p ON v.producto_id = p.producto_id
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.int_ventas_detalle"} */;
+[0m14:38:21.778925 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.468 seconds
+[0m14:38:21.780446 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5E426930>]}
+[0m14:38:21.781430 [info ] [Thread-2 (]: 6 of 7 OK created sql view model STAGING.int_ventas_detalle .................... [[32mSUCCESS 1[0m in 0.48s]
+[0m14:38:21.781430 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.int_ventas_detalle
+[0m14:38:21.782410 [debug] [Thread-2 (]: Began running node model.actividad04_dw.fct_ventas
+[0m14:38:21.782410 [info ] [Thread-2 (]: 7 of 7 START sql view model STAGING.fct_ventas ................................. [RUN]
+[0m14:38:21.782410 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.int_ventas_detalle, now model.actividad04_dw.fct_ventas)
+[0m14:38:21.783383 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.fct_ventas
+[0m14:38:21.785336 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.fct_ventas"
+[0m14:38:21.787882 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.fct_ventas
+[0m14:38:21.789404 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.fct_ventas"
+[0m14:38:21.790437 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.fct_ventas"
+[0m14:38:21.790437 [debug] [Thread-2 (]: On model.actividad04_dw.fct_ventas: create or replace   view DB_VENTAS.STAGING.fct_ventas
+  
+  
+  
+  
+  as (
+    SELECT
+    vd.venta_id,
+    vd.cliente_id,
+    vd.producto_id,
+    vd.fecha,
+    vd.cantidad,
+    vd.descuento,
+    vd.monto_neto,
+    DATE_TRUNC('month', vd.fecha) AS mes_venta
+FROM DB_VENTAS.STAGING.int_ventas_detalle vd
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.fct_ventas"} */;
+[0m14:38:22.238466 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.447 seconds
+[0m14:38:22.239506 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c81c209c-6573-4581-8dcc-62d34d2f09b5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5E3E6420>]}
+[0m14:38:22.239506 [info ] [Thread-2 (]: 7 of 7 OK created sql view model STAGING.fct_ventas ............................ [[32mSUCCESS 1[0m in 0.46s]
+[0m14:38:22.240539 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.fct_ventas
+[0m14:38:22.241522 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:38:22.241522 [debug] [MainThread]: Connection 'list_DB_VENTAS' was left open.
+[0m14:38:22.241522 [debug] [MainThread]: On list_DB_VENTAS: Close
+[0m14:38:22.520631 [debug] [MainThread]: Connection 'list_DB_VENTAS_STAGING' was left open.
+[0m14:38:22.520631 [debug] [MainThread]: On list_DB_VENTAS_STAGING: Close
+[0m14:38:22.771574 [debug] [MainThread]: Connection 'model.actividad04_dw.fct_ventas' was left open.
+[0m14:38:22.771574 [debug] [MainThread]: On model.actividad04_dw.fct_ventas: Close
+[0m14:38:23.025543 [info ] [MainThread]: 
+[0m14:38:23.025543 [info ] [MainThread]: Finished running 7 view models in 0 hours 0 minutes and 7.34 seconds (7.34s).
+[0m14:38:23.026519 [debug] [MainThread]: Command end result
+[0m14:38:23.047310 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:38:23.049271 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:38:23.052736 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\run_results.json
+[0m14:38:23.053714 [info ] [MainThread]: 
+[0m14:38:23.053714 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:38:23.053714 [info ] [MainThread]: 
+[0m14:38:23.054693 [info ] [MainThread]: Done. PASS=7 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=7
+[0m14:38:23.054693 [debug] [MainThread]: Command `dbt run` succeeded at 14:38:23.054693 after 8.33 seconds
+[0m14:38:23.054693 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C5B4035F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C594FF800>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021C594FC1D0>]}
+[0m14:38:23.054693 [debug] [MainThread]: Flushing usage events
+[0m14:38:24.067015 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:39:20.725680 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB07EB6E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0AE23FB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0AE20620>]}
+
+
+============================== 14:39:20.728617 | d0e006f8-8a3c-4b96-b631-f2d156bd891a ==============================
+[0m14:39:20.728617 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:39:20.729593 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt test', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m14:39:20.934728 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:39:20.934728 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:39:20.935704 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:39:21.090611 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'd0e006f8-8a3c-4b96-b631-f2d156bd891a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0DF88EF0>]}
+[0m14:39:21.126604 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'd0e006f8-8a3c-4b96-b631-f2d156bd891a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0DE73380>]}
+[0m14:39:21.128110 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m14:39:21.355722 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m14:39:21.456412 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:39:21.456412 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:39:21.457916 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:39:21.461857 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.actividad04_dw.example
+[0m14:39:21.486436 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'd0e006f8-8a3c-4b96-b631-f2d156bd891a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0E12BDA0>]}
+[0m14:39:21.538195 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:39:21.540156 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:39:21.555410 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'd0e006f8-8a3c-4b96-b631-f2d156bd891a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0E303E00>]}
+[0m14:39:21.556387 [info ] [MainThread]: Found 7 models, 9 data tests, 3 sources, 536 macros
+[0m14:39:21.556387 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd0e006f8-8a3c-4b96-b631-f2d156bd891a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0E0F3AD0>]}
+[0m14:39:21.557986 [info ] [MainThread]: 
+[0m14:39:21.557986 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:39:21.558874 [info ] [MainThread]: 
+[0m14:39:21.558874 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:39:21.561833 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DB_VENTAS_STAGING'
+[0m14:39:21.614493 [debug] [ThreadPool]: Using snowflake connection "list_DB_VENTAS_STAGING"
+[0m14:39:21.614493 [debug] [ThreadPool]: On list_DB_VENTAS_STAGING: show objects in DB_VENTAS.STAGING
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "list_DB_VENTAS_STAGING"} */;
+[0m14:39:21.614493 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:39:23.481932 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 1.867 seconds
+[0m14:39:23.484874 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'd0e006f8-8a3c-4b96-b631-f2d156bd891a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0E2D44D0>]}
+[0m14:39:23.486856 [debug] [Thread-2 (]: Began running node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:39:23.486856 [info ] [Thread-2 (]: 1 of 9 START test accepted_values_dim_clientes_segmento__Retail__Mayorista ..... [RUN]
+[0m14:39:23.487897 [debug] [Thread-2 (]: Acquiring new snowflake connection 'test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658'
+[0m14:39:23.487897 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:39:23.497775 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658"
+[0m14:39:23.498757 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:39:23.514595 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658"
+[0m14:39:23.515572 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658"
+[0m14:39:23.516548 [debug] [Thread-2 (]: On test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        segmento as value_field,
+        count(*) as n_records
+
+    from DB_VENTAS.STAGING.dim_clientes
+    group by segmento
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'Retail','Mayorista'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658"} */
+[0m14:39:23.516548 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:39:25.476182 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.960 seconds
+[0m14:39:25.484209 [info ] [Thread-2 (]: 1 of 9 PASS accepted_values_dim_clientes_segmento__Retail__Mayorista ........... [[32mPASS[0m in 2.00s]
+[0m14:39:25.484209 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:39:25.485183 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:39:25.485183 [info ] [Thread-2 (]: 2 of 9 START test not_null_dim_clientes_cliente_id ............................. [RUN]
+[0m14:39:25.485183 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658, now test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286)
+[0m14:39:25.486159 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:39:25.490131 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286"
+[0m14:39:25.491666 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:39:25.493207 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286"
+[0m14:39:25.494190 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286"
+[0m14:39:25.494190 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select cliente_id
+from DB_VENTAS.STAGING.dim_clientes
+where cliente_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286"} */
+[0m14:39:25.857857 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.363 seconds
+[0m14:39:25.858836 [info ] [Thread-2 (]: 2 of 9 PASS not_null_dim_clientes_cliente_id ................................... [[32mPASS[0m in 0.37s]
+[0m14:39:25.859813 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:39:25.859813 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:39:25.859813 [info ] [Thread-2 (]: 3 of 9 START test not_null_dim_productos_producto_id ........................... [RUN]
+[0m14:39:25.860790 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286, now test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13)
+[0m14:39:25.860790 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:39:25.863754 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13"
+[0m14:39:25.864727 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:39:25.866680 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13"
+[0m14:39:25.867657 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13"
+[0m14:39:25.868637 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select producto_id
+from DB_VENTAS.STAGING.dim_productos
+where producto_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13"} */
+[0m14:39:26.224528 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.356 seconds
+[0m14:39:26.225534 [info ] [Thread-2 (]: 3 of 9 PASS not_null_dim_productos_producto_id ................................. [[32mPASS[0m in 0.37s]
+[0m14:39:26.227050 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:39:26.227585 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:39:26.227585 [info ] [Thread-2 (]: 4 of 9 START test not_null_fct_ventas_cliente_id ............................... [RUN]
+[0m14:39:26.227585 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13, now test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297)
+[0m14:39:26.228569 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:39:26.230522 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297"
+[0m14:39:26.232026 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:39:26.233009 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297"
+[0m14:39:26.233986 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297"
+[0m14:39:26.234961 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select cliente_id
+from DB_VENTAS.STAGING.fct_ventas
+where cliente_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297"} */
+[0m14:39:26.653048 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.418 seconds
+[0m14:39:26.654026 [info ] [Thread-2 (]: 4 of 9 PASS not_null_fct_ventas_cliente_id ..................................... [[32mPASS[0m in 0.43s]
+[0m14:39:26.654026 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:39:26.654026 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:39:26.655532 [info ] [Thread-2 (]: 5 of 9 START test not_null_fct_ventas_monto_neto ............................... [RUN]
+[0m14:39:26.655532 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297, now test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab)
+[0m14:39:26.656514 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:39:26.659444 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab"
+[0m14:39:26.660949 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:39:26.662962 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab"
+[0m14:39:26.663940 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab"
+[0m14:39:26.663940 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select monto_neto
+from DB_VENTAS.STAGING.fct_ventas
+where monto_neto is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab"} */
+[0m14:39:27.057967 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.393 seconds
+[0m14:39:27.058943 [error] [Thread-2 (]: 5 of 9 FAIL 8 not_null_fct_ventas_monto_neto ................................... [[31mFAIL 8[0m in 0.40s]
+[0m14:39:27.059919 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:39:27.059919 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:39:27.059919 [info ] [Thread-2 (]: 6 of 9 START test not_null_fct_ventas_venta_id ................................. [RUN]
+[0m14:39:27.060896 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab, now test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4)
+[0m14:39:27.060896 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:39:27.063408 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4"
+[0m14:39:27.064386 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:39:27.067347 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4"
+[0m14:39:27.069307 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4"
+[0m14:39:27.070284 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select venta_id
+from DB_VENTAS.STAGING.fct_ventas
+where venta_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4"} */
+[0m14:39:27.541897 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.472 seconds
+[0m14:39:27.543856 [info ] [Thread-2 (]: 6 of 9 PASS not_null_fct_ventas_venta_id ....................................... [[32mPASS[0m in 0.48s]
+[0m14:39:27.543856 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:39:27.543856 [debug] [Thread-2 (]: Began running node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:39:27.544860 [info ] [Thread-2 (]: 7 of 9 START test unique_dim_clientes_cliente_id ............................... [RUN]
+[0m14:39:27.544860 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4, now test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce)
+[0m14:39:27.544860 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:39:27.548843 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce"
+[0m14:39:27.549846 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:39:27.551836 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce"
+[0m14:39:27.552818 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce"
+[0m14:39:27.552818 [debug] [Thread-2 (]: On test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    cliente_id as unique_field,
+    count(*) as n_records
+
+from DB_VENTAS.STAGING.dim_clientes
+where cliente_id is not null
+group by cliente_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce"} */
+[0m14:39:27.853850 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.301 seconds
+[0m14:39:27.855802 [info ] [Thread-2 (]: 7 of 9 PASS unique_dim_clientes_cliente_id ..................................... [[32mPASS[0m in 0.31s]
+[0m14:39:27.855802 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:39:27.856779 [debug] [Thread-2 (]: Began running node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:39:27.856779 [info ] [Thread-2 (]: 8 of 9 START test unique_dim_productos_producto_id ............................. [RUN]
+[0m14:39:27.856779 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce, now test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379)
+[0m14:39:27.857826 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:39:27.859853 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379"
+[0m14:39:27.860839 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:39:27.862374 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379"
+[0m14:39:27.865311 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379"
+[0m14:39:27.865311 [debug] [Thread-2 (]: On test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    producto_id as unique_field,
+    count(*) as n_records
+
+from DB_VENTAS.STAGING.dim_productos
+where producto_id is not null
+group by producto_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379"} */
+[0m14:39:28.095709 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.231 seconds
+[0m14:39:28.097279 [info ] [Thread-2 (]: 8 of 9 PASS unique_dim_productos_producto_id ................................... [[32mPASS[0m in 0.24s]
+[0m14:39:28.098284 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:39:28.098284 [debug] [Thread-2 (]: Began running node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:39:28.098284 [info ] [Thread-2 (]: 9 of 9 START test unique_fct_ventas_venta_id ................................... [RUN]
+[0m14:39:28.098284 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379, now test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08)
+[0m14:39:28.099831 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:39:28.102340 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08"
+[0m14:39:28.103324 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:39:28.105274 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08"
+[0m14:39:28.106253 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08"
+[0m14:39:28.106253 [debug] [Thread-2 (]: On test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    venta_id as unique_field,
+    count(*) as n_records
+
+from DB_VENTAS.STAGING.fct_ventas
+where venta_id is not null
+group by venta_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08"} */
+[0m14:39:28.406005 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.300 seconds
+[0m14:39:28.407989 [info ] [Thread-2 (]: 9 of 9 PASS unique_fct_ventas_venta_id ......................................... [[32mPASS[0m in 0.31s]
+[0m14:39:28.407989 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:39:28.408965 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:39:28.408965 [debug] [MainThread]: Connection 'list_DB_VENTAS_STAGING' was left open.
+[0m14:39:28.408965 [debug] [MainThread]: On list_DB_VENTAS_STAGING: Close
+[0m14:39:28.680800 [debug] [MainThread]: Connection 'test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08' was left open.
+[0m14:39:28.680800 [debug] [MainThread]: On test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08: Close
+[0m14:39:28.942821 [info ] [MainThread]: 
+[0m14:39:28.943796 [info ] [MainThread]: Finished running 9 data tests in 0 hours 0 minutes and 7.38 seconds (7.38s).
+[0m14:39:28.945302 [debug] [MainThread]: Command end result
+[0m14:39:28.964581 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:39:28.966535 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:39:28.971014 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\run_results.json
+[0m14:39:28.971014 [info ] [MainThread]: 
+[0m14:39:28.972020 [info ] [MainThread]: [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m14:39:28.972020 [info ] [MainThread]: 
+[0m14:39:28.972020 [error] [MainThread]: [31mFailure in test not_null_fct_ventas_monto_neto (models\marts\schema.yml)[0m
+[0m14:39:28.973003 [error] [MainThread]:   Got 8 results, configured to fail if != 0
+[0m14:39:28.973003 [info ] [MainThread]: 
+[0m14:39:28.973003 [info ] [MainThread]:   compiled code at target\compiled\actividad04_dw\models\marts\schema.yml\not_null_fct_ventas_monto_neto.sql
+[0m14:39:28.973979 [info ] [MainThread]: 
+[0m14:39:28.973979 [info ] [MainThread]: Done. PASS=8 WARN=0 ERROR=1 SKIP=0 NO-OP=0 TOTAL=9
+[0m14:39:28.974956 [debug] [MainThread]: Command `dbt test` failed at 14:39:28.974956 after 8.35 seconds
+[0m14:39:28.974956 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0B7ED3D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0BA3DD30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BB0BA3E9C0>]}
+[0m14:39:28.974956 [debug] [MainThread]: Flushing usage events
+[0m14:39:29.854525 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:47:47.531034 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183EC84D790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183ED443CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183EBF838C0>]}
+
+
+============================== 14:47:47.533975 | 18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b ==============================
+[0m14:47:47.533975 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:47:47.533975 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m14:47:47.741328 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:47:47.742312 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:47:47.742312 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:47:47.899338 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183EF9112B0>]}
+[0m14:47:47.935895 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183EF967230>]}
+[0m14:47:47.936902 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m14:47:48.179731 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m14:47:48.279171 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:47:48.279171 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:47:48.279171 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:47:48.311896 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183EFF1E750>]}
+[0m14:47:48.363880 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:47:48.365831 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:47:48.372908 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183F023DBB0>]}
+[0m14:47:48.373891 [info ] [MainThread]: Found 7 models, 9 data tests, 3 sources, 536 macros
+[0m14:47:48.373891 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183EF9435C0>]}
+[0m14:47:48.375843 [info ] [MainThread]: 
+[0m14:47:48.376907 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:47:48.376907 [info ] [MainThread]: 
+[0m14:47:48.376907 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:47:48.381014 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DB_VENTAS'
+[0m14:47:48.430314 [debug] [ThreadPool]: Using snowflake connection "list_DB_VENTAS"
+[0m14:47:48.431333 [debug] [ThreadPool]: On list_DB_VENTAS: show terse schemas in database DB_VENTAS
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "list_DB_VENTAS"} */
+[0m14:47:48.431333 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:47:50.247703 [debug] [ThreadPool]: SQL status: SUCCESS 5 in 1.817 seconds
+[0m14:47:50.249657 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DB_VENTAS_STAGING'
+[0m14:47:50.257278 [debug] [ThreadPool]: Using snowflake connection "list_DB_VENTAS_STAGING"
+[0m14:47:50.257278 [debug] [ThreadPool]: On list_DB_VENTAS_STAGING: show objects in DB_VENTAS.STAGING
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "list_DB_VENTAS_STAGING"} */;
+[0m14:47:50.257278 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:47:51.596865 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 1.339 seconds
+[0m14:47:51.599830 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183EA6CB650>]}
+[0m14:47:51.601338 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_clientes
+[0m14:47:51.602322 [info ] [Thread-2 (]: 1 of 7 START sql view model STAGING.stg_clientes ............................... [RUN]
+[0m14:47:51.602322 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.actividad04_dw.stg_clientes'
+[0m14:47:51.602322 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_clientes
+[0m14:47:51.607766 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_clientes"
+[0m14:47:51.608750 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_clientes
+[0m14:47:51.628049 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.stg_clientes"
+[0m14:47:51.629030 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.stg_clientes"
+[0m14:47:51.629030 [debug] [Thread-2 (]: On model.actividad04_dw.stg_clientes: create or replace   view DB_VENTAS.STAGING.stg_clientes
+  
+  
+  
+  
+  as (
+    WITH source AS (
+    SELECT * FROM DB_VENTAS.RAW.raw_clientes
+)
+SELECT
+    cliente_id,
+    TRIM(nombre)   AS nombre_cliente,
+    TRIM(ciudad)   AS ciudad,
+    TRIM(segmento) AS segmento
+FROM source
+WHERE cliente_id IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.stg_clientes"} */;
+[0m14:47:51.630009 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:47:53.056774 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.427 seconds
+[0m14:47:53.074076 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183EEC1DA60>]}
+[0m14:47:53.074076 [info ] [Thread-2 (]: 1 of 7 OK created sql view model STAGING.stg_clientes .......................... [[32mSUCCESS 1[0m in 1.47s]
+[0m14:47:53.074076 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_clientes
+[0m14:47:53.075582 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_productos
+[0m14:47:53.075582 [info ] [Thread-2 (]: 2 of 7 START sql view model STAGING.stg_productos .............................. [RUN]
+[0m14:47:53.075582 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_clientes, now model.actividad04_dw.stg_productos)
+[0m14:47:53.076565 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_productos
+[0m14:47:53.078071 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_productos"
+[0m14:47:53.079053 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_productos
+[0m14:47:53.081037 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.stg_productos"
+[0m14:47:53.082996 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.stg_productos"
+[0m14:47:53.082996 [debug] [Thread-2 (]: On model.actividad04_dw.stg_productos: create or replace   view DB_VENTAS.STAGING.stg_productos
+  
+  
+  
+  
+  as (
+    WITH source AS (
+    SELECT * FROM DB_VENTAS.RAW.raw_productos
+)
+SELECT
+    producto_id,
+    TRIM(nombre)    AS nombre_producto,
+    TRIM(categoria) AS categoria,
+    precio_unitario
+FROM source
+WHERE producto_id IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.stg_productos"} */;
+[0m14:47:53.410138 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.327 seconds
+[0m14:47:53.411177 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183F1A27FE0>]}
+[0m14:47:53.412157 [info ] [Thread-2 (]: 2 of 7 OK created sql view model STAGING.stg_productos ......................... [[32mSUCCESS 1[0m in 0.34s]
+[0m14:47:53.412157 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_productos
+[0m14:47:53.413134 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_ventas
+[0m14:47:53.413134 [info ] [Thread-2 (]: 3 of 7 START sql view model STAGING.stg_ventas ................................. [RUN]
+[0m14:47:53.413134 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_productos, now model.actividad04_dw.stg_ventas)
+[0m14:47:53.414112 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_ventas
+[0m14:47:53.415618 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_ventas"
+[0m14:47:53.416676 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_ventas
+[0m14:47:53.418183 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.stg_ventas"
+[0m14:47:53.419175 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.stg_ventas"
+[0m14:47:53.419175 [debug] [Thread-2 (]: On model.actividad04_dw.stg_ventas: create or replace   view DB_VENTAS.STAGING.stg_ventas
+  
+  
+  
+  
+  as (
+    WITH source AS (
+    SELECT * FROM DB_VENTAS.RAW.raw_ventas
+)
+SELECT
+    venta_id,
+    cliente_id,
+    producto_id,
+    cantidad,
+    fecha,
+    descuento
+FROM source
+WHERE venta_id IS NOT NULL
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.stg_ventas"} */;
+[0m14:47:53.709785 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.291 seconds
+[0m14:47:53.712271 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183F19A7290>]}
+[0m14:47:53.713250 [info ] [Thread-2 (]: 3 of 7 OK created sql view model STAGING.stg_ventas ............................ [[32mSUCCESS 1[0m in 0.30s]
+[0m14:47:53.713250 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_ventas
+[0m14:47:53.713250 [debug] [Thread-2 (]: Began running node model.actividad04_dw.dim_clientes
+[0m14:47:53.714226 [info ] [Thread-2 (]: 4 of 7 START sql view model STAGING.dim_clientes ............................... [RUN]
+[0m14:47:53.714226 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_ventas, now model.actividad04_dw.dim_clientes)
+[0m14:47:53.714226 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.dim_clientes
+[0m14:47:53.716714 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.dim_clientes"
+[0m14:47:53.716714 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.dim_clientes
+[0m14:47:53.719201 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.dim_clientes"
+[0m14:47:53.720178 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.dim_clientes"
+[0m14:47:53.720178 [debug] [Thread-2 (]: On model.actividad04_dw.dim_clientes: create or replace   view DB_VENTAS.STAGING.dim_clientes
+  
+  
+  
+  
+  as (
+    SELECT
+    cliente_id,
+    nombre_cliente,
+    ciudad,
+    segmento
+FROM DB_VENTAS.STAGING.stg_clientes
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.dim_clientes"} */;
+[0m14:47:54.042355 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.321 seconds
+[0m14:47:54.043333 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183F09090A0>]}
+[0m14:47:54.044309 [info ] [Thread-2 (]: 4 of 7 OK created sql view model STAGING.dim_clientes .......................... [[32mSUCCESS 1[0m in 0.33s]
+[0m14:47:54.044309 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.dim_clientes
+[0m14:47:54.044309 [debug] [Thread-2 (]: Began running node model.actividad04_dw.dim_productos
+[0m14:47:54.044309 [info ] [Thread-2 (]: 5 of 7 START sql view model STAGING.dim_productos .............................. [RUN]
+[0m14:47:54.045815 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.dim_clientes, now model.actividad04_dw.dim_productos)
+[0m14:47:54.045815 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.dim_productos
+[0m14:47:54.047882 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.dim_productos"
+[0m14:47:54.047882 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.dim_productos
+[0m14:47:54.049842 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.dim_productos"
+[0m14:47:54.049842 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.dim_productos"
+[0m14:47:54.051348 [debug] [Thread-2 (]: On model.actividad04_dw.dim_productos: create or replace   view DB_VENTAS.STAGING.dim_productos
+  
+  
+  
+  
+  as (
+    SELECT
+    producto_id,
+    nombre_producto,
+    categoria,
+    precio_unitario
+FROM DB_VENTAS.STAGING.stg_productos
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.dim_productos"} */;
+[0m14:47:54.411159 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.360 seconds
+[0m14:47:54.413117 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183F1A534D0>]}
+[0m14:47:54.413117 [info ] [Thread-2 (]: 5 of 7 OK created sql view model STAGING.dim_productos ......................... [[32mSUCCESS 1[0m in 0.37s]
+[0m14:47:54.414093 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.dim_productos
+[0m14:47:54.414093 [debug] [Thread-2 (]: Began running node model.actividad04_dw.int_ventas_detalle
+[0m14:47:54.414093 [info ] [Thread-2 (]: 6 of 7 START sql view model STAGING.int_ventas_detalle ......................... [RUN]
+[0m14:47:54.415069 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.dim_productos, now model.actividad04_dw.int_ventas_detalle)
+[0m14:47:54.415069 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.int_ventas_detalle
+[0m14:47:54.417095 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.int_ventas_detalle"
+[0m14:47:54.418113 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.int_ventas_detalle
+[0m14:47:54.419096 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.int_ventas_detalle"
+[0m14:47:54.420074 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.int_ventas_detalle"
+[0m14:47:54.421080 [debug] [Thread-2 (]: On model.actividad04_dw.int_ventas_detalle: create or replace   view DB_VENTAS.STAGING.int_ventas_detalle
+  
+  
+  
+  
+  as (
+    WITH ventas AS (
+    SELECT * FROM DB_VENTAS.STAGING.stg_ventas
+),
+productos AS (
+    SELECT * FROM DB_VENTAS.STAGING.stg_productos
+)
+SELECT
+    v.venta_id,
+    v.cliente_id,
+    v.producto_id,
+    v.cantidad,
+    v.fecha,
+    v.descuento,
+    p.nombre_producto,
+    p.categoria,
+    p.precio_unitario,
+    COALESCE(ROUND(v.cantidad * p.precio_unitario * (1 - COALESCE(v.descuento, 0)), 2), 0) AS monto_neto
+FROM ventas v
+LEFT JOIN productos p ON v.producto_id = p.producto_id
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.int_ventas_detalle"} */;
+[0m14:47:54.904177 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.483 seconds
+[0m14:47:54.906137 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183F06056D0>]}
+[0m14:47:54.906137 [info ] [Thread-2 (]: 6 of 7 OK created sql view model STAGING.int_ventas_detalle .................... [[32mSUCCESS 1[0m in 0.49s]
+[0m14:47:54.906137 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.int_ventas_detalle
+[0m14:47:54.907186 [debug] [Thread-2 (]: Began running node model.actividad04_dw.fct_ventas
+[0m14:47:54.907722 [info ] [Thread-2 (]: 7 of 7 START sql view model STAGING.fct_ventas ................................. [RUN]
+[0m14:47:54.907722 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.int_ventas_detalle, now model.actividad04_dw.fct_ventas)
+[0m14:47:54.907722 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.fct_ventas
+[0m14:47:54.911185 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.fct_ventas"
+[0m14:47:54.911185 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.fct_ventas
+[0m14:47:54.913174 [debug] [Thread-2 (]: Writing runtime sql for node "model.actividad04_dw.fct_ventas"
+[0m14:47:54.915133 [debug] [Thread-2 (]: Using snowflake connection "model.actividad04_dw.fct_ventas"
+[0m14:47:54.915133 [debug] [Thread-2 (]: On model.actividad04_dw.fct_ventas: create or replace   view DB_VENTAS.STAGING.fct_ventas
+  
+  
+  
+  
+  as (
+    SELECT
+    vd.venta_id,
+    vd.cliente_id,
+    vd.producto_id,
+    vd.fecha,
+    vd.cantidad,
+    vd.descuento,
+    vd.monto_neto,
+    DATE_TRUNC('month', vd.fecha) AS mes_venta
+FROM DB_VENTAS.STAGING.int_ventas_detalle vd
+  )
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "model.actividad04_dw.fct_ventas"} */;
+[0m14:47:55.324193 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.409 seconds
+[0m14:47:55.325732 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '18c7fc5f-c54e-4ac5-ad0f-f9f307afd03b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183F1A6F140>]}
+[0m14:47:55.325732 [info ] [Thread-2 (]: 7 of 7 OK created sql view model STAGING.fct_ventas ............................ [[32mSUCCESS 1[0m in 0.42s]
+[0m14:47:55.326714 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.fct_ventas
+[0m14:47:55.327690 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:47:55.327690 [debug] [MainThread]: Connection 'list_DB_VENTAS' was left open.
+[0m14:47:55.327690 [debug] [MainThread]: On list_DB_VENTAS: Close
+[0m14:47:55.606059 [debug] [MainThread]: Connection 'list_DB_VENTAS_STAGING' was left open.
+[0m14:47:55.607042 [debug] [MainThread]: On list_DB_VENTAS_STAGING: Close
+[0m14:47:55.885270 [debug] [MainThread]: Connection 'model.actividad04_dw.fct_ventas' was left open.
+[0m14:47:55.885270 [debug] [MainThread]: On model.actividad04_dw.fct_ventas: Close
+[0m14:47:56.158415 [info ] [MainThread]: 
+[0m14:47:56.159920 [info ] [MainThread]: Finished running 7 view models in 0 hours 0 minutes and 7.78 seconds (7.78s).
+[0m14:47:56.159920 [debug] [MainThread]: Command end result
+[0m14:47:56.181194 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:47:56.183152 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:47:56.187122 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\run_results.json
+[0m14:47:56.187122 [info ] [MainThread]: 
+[0m14:47:56.187122 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:47:56.188099 [info ] [MainThread]: 
+[0m14:47:56.188099 [info ] [MainThread]: Done. PASS=7 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=7
+[0m14:47:56.189129 [debug] [MainThread]: Command `dbt run` succeeded at 14:47:56.189129 after 8.80 seconds
+[0m14:47:56.189129 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183EEBA76B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183ED7D3140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000183ECEEA6C0>]}
+[0m14:47:56.189129 [debug] [MainThread]: Flushing usage events
+[0m14:47:57.227046 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:48:09.640180 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E0BCE64E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E0EB4FEC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E0EB4F980>]}
+
+
+============================== 14:48:09.642667 | fbc15f30-6f12-4a7c-a76c-dac1ba47b36f ==============================
+[0m14:48:09.642667 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:48:09.642667 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt test', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m14:48:09.846664 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:48:09.846664 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:48:09.846664 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:48:10.006464 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'fbc15f30-6f12-4a7c-a76c-dac1ba47b36f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E11439550>]}
+[0m14:48:10.045548 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'fbc15f30-6f12-4a7c-a76c-dac1ba47b36f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E114CBD10>]}
+[0m14:48:10.045548 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m14:48:10.274374 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m14:48:10.360483 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:48:10.360483 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:48:10.360483 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:48:10.385725 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'fbc15f30-6f12-4a7c-a76c-dac1ba47b36f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E1172FEC0>]}
+[0m14:48:10.440752 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:48:10.442743 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:48:10.455599 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'fbc15f30-6f12-4a7c-a76c-dac1ba47b36f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E11C1CB90>]}
+[0m14:48:10.455599 [info ] [MainThread]: Found 7 models, 9 data tests, 3 sources, 536 macros
+[0m14:48:10.456581 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'fbc15f30-6f12-4a7c-a76c-dac1ba47b36f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E1190FE30>]}
+[0m14:48:10.456581 [info ] [MainThread]: 
+[0m14:48:10.458087 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:48:10.458087 [info ] [MainThread]: 
+[0m14:48:10.459071 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:48:10.461620 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DB_VENTAS_STAGING'
+[0m14:48:10.515489 [debug] [ThreadPool]: Using snowflake connection "list_DB_VENTAS_STAGING"
+[0m14:48:10.516471 [debug] [ThreadPool]: On list_DB_VENTAS_STAGING: show objects in DB_VENTAS.STAGING
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "list_DB_VENTAS_STAGING"} */;
+[0m14:48:10.516471 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:48:12.020808 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 1.504 seconds
+[0m14:48:12.022798 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'fbc15f30-6f12-4a7c-a76c-dac1ba47b36f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E11BBDA00>]}
+[0m14:48:12.024751 [debug] [Thread-2 (]: Began running node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:48:12.025757 [info ] [Thread-2 (]: 1 of 9 START test accepted_values_dim_clientes_segmento__Retail__Mayorista ..... [RUN]
+[0m14:48:12.025757 [debug] [Thread-2 (]: Acquiring new snowflake connection 'test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658'
+[0m14:48:12.025757 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:48:12.036608 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658"
+[0m14:48:12.036608 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:48:12.052451 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658"
+[0m14:48:12.053428 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658"
+[0m14:48:12.053428 [debug] [Thread-2 (]: On test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        segmento as value_field,
+        count(*) as n_records
+
+    from DB_VENTAS.STAGING.dim_clientes
+    group by segmento
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'Retail','Mayorista'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658"} */
+[0m14:48:12.053428 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:48:13.212781 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.159 seconds
+[0m14:48:13.218711 [info ] [Thread-2 (]: 1 of 9 PASS accepted_values_dim_clientes_segmento__Retail__Mayorista ........... [[32mPASS[0m in 1.19s]
+[0m14:48:13.218711 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:48:13.219688 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:48:13.219688 [info ] [Thread-2 (]: 2 of 9 START test not_null_dim_clientes_cliente_id ............................. [RUN]
+[0m14:48:13.219688 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658, now test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286)
+[0m14:48:13.219688 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:48:13.225613 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286"
+[0m14:48:13.225613 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:48:13.226597 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286"
+[0m14:48:13.228100 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286"
+[0m14:48:13.229087 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select cliente_id
+from DB_VENTAS.STAGING.dim_clientes
+where cliente_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286"} */
+[0m14:48:13.540041 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.311 seconds
+[0m14:48:13.541546 [info ] [Thread-2 (]: 2 of 9 PASS not_null_dim_clientes_cliente_id ................................... [[32mPASS[0m in 0.32s]
+[0m14:48:13.542529 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:48:13.542529 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:48:13.542529 [info ] [Thread-2 (]: 3 of 9 START test not_null_dim_productos_producto_id ........................... [RUN]
+[0m14:48:13.543503 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286, now test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13)
+[0m14:48:13.543503 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:48:13.546462 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13"
+[0m14:48:13.546462 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:48:13.548948 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13"
+[0m14:48:13.548948 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13"
+[0m14:48:13.549924 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select producto_id
+from DB_VENTAS.STAGING.dim_productos
+where producto_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13"} */
+[0m14:48:13.827967 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.278 seconds
+[0m14:48:13.829926 [info ] [Thread-2 (]: 3 of 9 PASS not_null_dim_productos_producto_id ................................. [[32mPASS[0m in 0.29s]
+[0m14:48:13.829926 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:48:13.829926 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:48:13.829926 [info ] [Thread-2 (]: 4 of 9 START test not_null_fct_ventas_cliente_id ............................... [RUN]
+[0m14:48:13.831432 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13, now test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297)
+[0m14:48:13.831432 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:48:13.834368 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297"
+[0m14:48:13.834368 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:48:13.836355 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297"
+[0m14:48:13.836355 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297"
+[0m14:48:13.836355 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select cliente_id
+from DB_VENTAS.STAGING.fct_ventas
+where cliente_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297"} */
+[0m14:48:14.192754 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.355 seconds
+[0m14:48:14.194709 [info ] [Thread-2 (]: 4 of 9 PASS not_null_fct_ventas_cliente_id ..................................... [[32mPASS[0m in 0.36s]
+[0m14:48:14.194709 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:48:14.194709 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:48:14.195714 [info ] [Thread-2 (]: 5 of 9 START test not_null_fct_ventas_monto_neto ............................... [RUN]
+[0m14:48:14.195714 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297, now test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab)
+[0m14:48:14.195714 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:48:14.199186 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab"
+[0m14:48:14.199186 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:48:14.201667 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab"
+[0m14:48:14.201667 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab"
+[0m14:48:14.202649 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select monto_neto
+from DB_VENTAS.STAGING.fct_ventas
+where monto_neto is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab"} */
+[0m14:48:14.739812 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.537 seconds
+[0m14:48:14.740790 [info ] [Thread-2 (]: 5 of 9 PASS not_null_fct_ventas_monto_neto ..................................... [[32mPASS[0m in 0.55s]
+[0m14:48:14.741795 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:48:14.741795 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:48:14.742776 [info ] [Thread-2 (]: 6 of 9 START test not_null_fct_ventas_venta_id ................................. [RUN]
+[0m14:48:14.742776 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab, now test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4)
+[0m14:48:14.742776 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:48:14.745731 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4"
+[0m14:48:14.746712 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:48:14.749197 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4"
+[0m14:48:14.750174 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4"
+[0m14:48:14.750174 [debug] [Thread-2 (]: On test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select venta_id
+from DB_VENTAS.STAGING.fct_ventas
+where venta_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4"} */
+[0m14:48:15.039751 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.290 seconds
+[0m14:48:15.041733 [info ] [Thread-2 (]: 6 of 9 PASS not_null_fct_ventas_venta_id ....................................... [[32mPASS[0m in 0.30s]
+[0m14:48:15.041733 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:48:15.041733 [debug] [Thread-2 (]: Began running node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:48:15.042714 [info ] [Thread-2 (]: 7 of 9 START test unique_dim_clientes_cliente_id ............................... [RUN]
+[0m14:48:15.042714 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4, now test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce)
+[0m14:48:15.042714 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:48:15.046655 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce"
+[0m14:48:15.048158 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:48:15.049143 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce"
+[0m14:48:15.050115 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce"
+[0m14:48:15.050115 [debug] [Thread-2 (]: On test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    cliente_id as unique_field,
+    count(*) as n_records
+
+from DB_VENTAS.STAGING.dim_clientes
+where cliente_id is not null
+group by cliente_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce"} */
+[0m14:48:15.313472 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.262 seconds
+[0m14:48:15.314451 [info ] [Thread-2 (]: 7 of 9 PASS unique_dim_clientes_cliente_id ..................................... [[32mPASS[0m in 0.27s]
+[0m14:48:15.315454 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:48:15.315454 [debug] [Thread-2 (]: Began running node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:48:15.315454 [info ] [Thread-2 (]: 8 of 9 START test unique_dim_productos_producto_id ............................. [RUN]
+[0m14:48:15.316437 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce, now test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379)
+[0m14:48:15.316437 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:48:15.318928 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379"
+[0m14:48:15.319904 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:48:15.320882 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379"
+[0m14:48:15.321888 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379"
+[0m14:48:15.321888 [debug] [Thread-2 (]: On test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    producto_id as unique_field,
+    count(*) as n_records
+
+from DB_VENTAS.STAGING.dim_productos
+where producto_id is not null
+group by producto_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379"} */
+[0m14:48:15.570899 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.249 seconds
+[0m14:48:15.572882 [info ] [Thread-2 (]: 8 of 9 PASS unique_dim_productos_producto_id ................................... [[32mPASS[0m in 0.26s]
+[0m14:48:15.572882 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:48:15.573859 [debug] [Thread-2 (]: Began running node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:48:15.573859 [info ] [Thread-2 (]: 9 of 9 START test unique_fct_ventas_venta_id ................................... [RUN]
+[0m14:48:15.573859 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379, now test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08)
+[0m14:48:15.574835 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:48:15.576819 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08"
+[0m14:48:15.577825 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:48:15.579784 [debug] [Thread-2 (]: Writing runtime sql for node "test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08"
+[0m14:48:15.580758 [debug] [Thread-2 (]: Using snowflake connection "test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08"
+[0m14:48:15.580758 [debug] [Thread-2 (]: On test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    venta_id as unique_field,
+    count(*) as n_records
+
+from DB_VENTAS.STAGING.fct_ventas
+where venta_id is not null
+group by venta_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "node_id": "test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08"} */
+[0m14:48:16.061905 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.481 seconds
+[0m14:48:16.063418 [info ] [Thread-2 (]: 9 of 9 PASS unique_fct_ventas_venta_id ......................................... [[32mPASS[0m in 0.49s]
+[0m14:48:16.063418 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:48:16.064393 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:48:16.064393 [debug] [MainThread]: Connection 'list_DB_VENTAS_STAGING' was left open.
+[0m14:48:16.064393 [debug] [MainThread]: On list_DB_VENTAS_STAGING: Close
+[0m14:48:16.343760 [debug] [MainThread]: Connection 'test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08' was left open.
+[0m14:48:16.344738 [debug] [MainThread]: On test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08: Close
+[0m14:48:16.596692 [info ] [MainThread]: 
+[0m14:48:16.596692 [info ] [MainThread]: Finished running 9 data tests in 0 hours 0 minutes and 6.14 seconds (6.14s).
+[0m14:48:16.597698 [debug] [MainThread]: Command end result
+[0m14:48:16.617962 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:48:16.618946 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:48:16.623861 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\run_results.json
+[0m14:48:16.623861 [info ] [MainThread]: 
+[0m14:48:16.623861 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:48:16.624837 [info ] [MainThread]: 
+[0m14:48:16.624837 [info ] [MainThread]: Done. PASS=9 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=9
+[0m14:48:16.625843 [debug] [MainThread]: Command `dbt test` succeeded at 14:48:16.624837 after 7.08 seconds
+[0m14:48:16.625843 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E103A87D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E1042D700>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014E103A8440>]}
+[0m14:48:16.625843 [debug] [MainThread]: Flushing usage events
+[0m14:48:17.322991 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:51:38.182458 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CCE867E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CEB64C50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CC10A900>]}
+
+
+============================== 14:51:38.185418 | 2f0c903b-c7d4-47a6-9899-96b4ea57d169 ==============================
+[0m14:51:38.185418 [info ] [MainThread]: Running with dbt=1.11.11
+[0m14:51:38.186402 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'invocation_command': 'dbt docs generate', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m14:51:38.394007 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m14:51:38.394007 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m14:51:38.394007 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m14:51:38.559097 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2f0c903b-c7d4-47a6-9899-96b4ea57d169', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CF9BA900>]}
+[0m14:51:38.599931 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2f0c903b-c7d4-47a6-9899-96b4ea57d169', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CCCDD4C0>]}
+[0m14:51:38.600904 [info ] [MainThread]: Registered adapter: snowflake=1.11.5
+[0m14:51:38.823937 [debug] [MainThread]: checksum: 30a8cc8fdcbf66701b0944d4ccce3fa46dd04b61e5df68b9f16d57b2e0e3f0be, vars: {}, profile: , target: , version: 1.11.11
+[0m14:51:38.912450 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:51:38.913426 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:51:38.913426 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:51:38.938178 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2f0c903b-c7d4-47a6-9899-96b4ea57d169', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CEBAE120>]}
+[0m14:51:38.947568 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2f0c903b-c7d4-47a6-9899-96b4ea57d169', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227D02304D0>]}
+[0m14:51:38.948553 [info ] [MainThread]: Found 7 models, 9 data tests, 3 sources, 536 macros
+[0m14:51:38.948553 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2f0c903b-c7d4-47a6-9899-96b4ea57d169', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CEDFCCB0>]}
+[0m14:51:38.950503 [info ] [MainThread]: 
+[0m14:51:38.950503 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m14:51:38.950503 [info ] [MainThread]: 
+[0m14:51:38.951481 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m14:51:38.953466 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_DB_VENTAS_STAGING'
+[0m14:51:39.007837 [debug] [ThreadPool]: Using snowflake connection "list_DB_VENTAS_STAGING"
+[0m14:51:39.008814 [debug] [ThreadPool]: On list_DB_VENTAS_STAGING: show objects in DB_VENTAS.STAGING
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "list_DB_VENTAS_STAGING"} */;
+[0m14:51:39.008814 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:51:40.541434 [debug] [ThreadPool]: SQL status: SUCCESS 7 in 1.533 seconds
+[0m14:51:40.543939 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2f0c903b-c7d4-47a6-9899-96b4ea57d169', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CA687800>]}
+[0m14:51:40.546472 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_clientes
+[0m14:51:40.547501 [debug] [Thread-2 (]: Acquiring new snowflake connection 'model.actividad04_dw.stg_clientes'
+[0m14:51:40.547501 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_clientes
+[0m14:51:40.553470 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_clientes"
+[0m14:51:40.554452 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_clientes
+[0m14:51:40.554452 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_clientes
+[0m14:51:40.554452 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_productos
+[0m14:51:40.555456 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_clientes, now model.actividad04_dw.stg_productos)
+[0m14:51:40.555456 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_productos
+[0m14:51:40.557442 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_productos"
+[0m14:51:40.558446 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_productos
+[0m14:51:40.558446 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_productos
+[0m14:51:40.558446 [debug] [Thread-2 (]: Began running node model.actividad04_dw.stg_ventas
+[0m14:51:40.559428 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_productos, now model.actividad04_dw.stg_ventas)
+[0m14:51:40.559428 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.stg_ventas
+[0m14:51:40.561382 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.stg_ventas"
+[0m14:51:40.562358 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.stg_ventas
+[0m14:51:40.562358 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.stg_ventas
+[0m14:51:40.563362 [debug] [Thread-2 (]: Began running node model.actividad04_dw.dim_clientes
+[0m14:51:40.563362 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.stg_ventas, now model.actividad04_dw.dim_clientes)
+[0m14:51:40.563883 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.dim_clientes
+[0m14:51:40.566396 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.dim_clientes"
+[0m14:51:40.566396 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.dim_clientes
+[0m14:51:40.567371 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.dim_clientes
+[0m14:51:40.567371 [debug] [Thread-2 (]: Began running node model.actividad04_dw.dim_productos
+[0m14:51:40.567371 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.dim_clientes, now model.actividad04_dw.dim_productos)
+[0m14:51:40.567371 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.dim_productos
+[0m14:51:40.569858 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.dim_productos"
+[0m14:51:40.569858 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.dim_productos
+[0m14:51:40.569858 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.dim_productos
+[0m14:51:40.571362 [debug] [Thread-2 (]: Began running node model.actividad04_dw.int_ventas_detalle
+[0m14:51:40.571362 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.dim_productos, now model.actividad04_dw.int_ventas_detalle)
+[0m14:51:40.571362 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.int_ventas_detalle
+[0m14:51:40.574374 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.int_ventas_detalle"
+[0m14:51:40.575423 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.int_ventas_detalle
+[0m14:51:40.576404 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.int_ventas_detalle
+[0m14:51:40.576404 [debug] [Thread-2 (]: Began running node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:51:40.577384 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.int_ventas_detalle, now test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658)
+[0m14:51:40.577384 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:51:40.587300 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658"
+[0m14:51:40.588277 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:51:40.588277 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658
+[0m14:51:40.588277 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:51:40.588277 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.accepted_values_dim_clientes_segmento__Retail__Mayorista.e93e3c9658, now test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286)
+[0m14:51:40.589783 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:51:40.595197 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286"
+[0m14:51:40.596179 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:51:40.596179 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286
+[0m14:51:40.596179 [debug] [Thread-2 (]: Began running node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:51:40.597157 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_dim_clientes_cliente_id.72dd473286, now test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce)
+[0m14:51:40.597157 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:51:40.601097 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce"
+[0m14:51:40.602073 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:51:40.602073 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce
+[0m14:51:40.603050 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:51:40.603050 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.unique_dim_clientes_cliente_id.3b564a3bce, now test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13)
+[0m14:51:40.603050 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:51:40.606062 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13"
+[0m14:51:40.607045 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:51:40.607045 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13
+[0m14:51:40.607045 [debug] [Thread-2 (]: Began running node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:51:40.608021 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_dim_productos_producto_id.40707f9c13, now test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379)
+[0m14:51:40.608021 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:51:40.611096 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379"
+[0m14:51:40.611096 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:51:40.612072 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379
+[0m14:51:40.612072 [debug] [Thread-2 (]: Began running node model.actividad04_dw.fct_ventas
+[0m14:51:40.612072 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.unique_dim_productos_producto_id.aea4cae379, now model.actividad04_dw.fct_ventas)
+[0m14:51:40.613049 [debug] [Thread-2 (]: Began compiling node model.actividad04_dw.fct_ventas
+[0m14:51:40.614025 [debug] [Thread-2 (]: Writing injected SQL for node "model.actividad04_dw.fct_ventas"
+[0m14:51:40.614025 [debug] [Thread-2 (]: Began executing node model.actividad04_dw.fct_ventas
+[0m14:51:40.615529 [debug] [Thread-2 (]: Finished running node model.actividad04_dw.fct_ventas
+[0m14:51:40.616055 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:51:40.616055 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.actividad04_dw.fct_ventas, now test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297)
+[0m14:51:40.617105 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:51:40.619056 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297"
+[0m14:51:40.620035 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:51:40.620035 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297
+[0m14:51:40.621009 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:51:40.621009 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_fct_ventas_cliente_id.6554f35297, now test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab)
+[0m14:51:40.621009 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:51:40.623939 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab"
+[0m14:51:40.625444 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:51:40.625444 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab
+[0m14:51:40.625444 [debug] [Thread-2 (]: Began running node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:51:40.625444 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_fct_ventas_monto_neto.4ee10acdab, now test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4)
+[0m14:51:40.626469 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:51:40.629476 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4"
+[0m14:51:40.629476 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:51:40.630451 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4
+[0m14:51:40.630451 [debug] [Thread-2 (]: Began running node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:51:40.631429 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.actividad04_dw.not_null_fct_ventas_venta_id.1fdac761f4, now test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08)
+[0m14:51:40.631429 [debug] [Thread-2 (]: Began compiling node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:51:40.634358 [debug] [Thread-2 (]: Writing injected SQL for node "test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08"
+[0m14:51:40.635364 [debug] [Thread-2 (]: Began executing node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:51:40.635364 [debug] [Thread-2 (]: Finished running node test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08
+[0m14:51:40.635364 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:51:40.635364 [debug] [MainThread]: Connection 'list_DB_VENTAS_STAGING' was left open.
+[0m14:51:40.635364 [debug] [MainThread]: On list_DB_VENTAS_STAGING: Close
+[0m14:51:40.902328 [debug] [MainThread]: Connection 'test.actividad04_dw.unique_fct_ventas_venta_id.4dcb1c6e08' was properly closed.
+[0m14:51:40.904281 [debug] [MainThread]: Command end result
+[0m14:51:40.956394 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:51:40.958352 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:51:40.962287 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\run_results.json
+[0m14:51:40.965245 [debug] [MainThread]: Acquiring new snowflake connection 'generate_catalog'
+[0m14:51:40.965245 [info ] [MainThread]: Building catalog
+[0m14:51:40.972218 [debug] [ThreadPool]: Acquiring new snowflake connection 'DB_VENTAS.information_schema'
+[0m14:51:40.981603 [debug] [ThreadPool]: Using snowflake connection "DB_VENTAS.information_schema"
+[0m14:51:40.981603 [debug] [ThreadPool]: On DB_VENTAS.information_schema: with tables as (
+            select
+        table_catalog as "table_database",
+        table_schema as "table_schema",
+        table_name as "table_name",
+        case
+            when is_dynamic = 'YES' and table_type = 'BASE TABLE' THEN 'DYNAMIC TABLE'
+            else table_type
+        end as "table_type",
+        comment as "table_comment",
+
+        -- note: this is the _role_ that owns the table
+        table_owner as "table_owner",
+
+        'Clustering Key' as "stats:clustering_key:label",
+        clustering_key as "stats:clustering_key:value",
+        'The key used to cluster this table' as "stats:clustering_key:description",
+        (clustering_key is not null) as "stats:clustering_key:include",
+
+        'Row Count' as "stats:row_count:label",
+        row_count as "stats:row_count:value",
+        'An approximate count of rows in this table' as "stats:row_count:description",
+        (row_count is not null) as "stats:row_count:include",
+
+        'Approximate Size' as "stats:bytes:label",
+        bytes as "stats:bytes:value",
+        'Approximate size of the table as reported by Snowflake' as "stats:bytes:description",
+        (bytes is not null) as "stats:bytes:include",
+
+        'Last Modified' as "stats:last_modified:label",
+        to_varchar(convert_timezone('UTC', last_altered), 'yyyy-mm-dd HH24:MI'||'UTC') as "stats:last_modified:value",
+        'The timestamp for last update/change' as "stats:last_modified:description",
+        (last_altered is not null and table_type='BASE TABLE') as "stats:last_modified:include"
+    from DB_VENTAS.INFORMATION_SCHEMA.tables
+            where (
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'int_ventas_detalle' and upper("table_name") = upper('int_ventas_detalle')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'stg_productos' and upper("table_name") = upper('stg_productos')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'RAW' and upper("table_schema") = upper('RAW')
+
+                    and 
+    "table_name" ilike 'raw_productos' and upper("table_name") = upper('raw_productos')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'fct_ventas' and upper("table_name") = upper('fct_ventas')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'stg_clientes' and upper("table_name") = upper('stg_clientes')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'dim_clientes' and upper("table_name") = upper('dim_clientes')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'stg_ventas' and upper("table_name") = upper('stg_ventas')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'RAW' and upper("table_schema") = upper('RAW')
+
+                    and 
+    "table_name" ilike 'raw_ventas' and upper("table_name") = upper('raw_ventas')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'RAW' and upper("table_schema") = upper('RAW')
+
+                    and 
+    "table_name" ilike 'raw_clientes' and upper("table_name") = upper('raw_clientes')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'dim_productos' and upper("table_name") = upper('dim_productos')
+
+                )
+            )
+        ),
+        columns as (
+            select
+        table_catalog as "table_database",
+        table_schema as "table_schema",
+        table_name as "table_name",
+
+        column_name as "column_name",
+        ordinal_position as "column_index",
+        data_type as "column_type",
+        comment as "column_comment"
+    from DB_VENTAS.INFORMATION_SCHEMA.columns
+            where (
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'int_ventas_detalle' and upper("table_name") = upper('int_ventas_detalle')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'stg_productos' and upper("table_name") = upper('stg_productos')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'RAW' and upper("table_schema") = upper('RAW')
+
+                    and 
+    "table_name" ilike 'raw_productos' and upper("table_name") = upper('raw_productos')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'fct_ventas' and upper("table_name") = upper('fct_ventas')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'stg_clientes' and upper("table_name") = upper('stg_clientes')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'dim_clientes' and upper("table_name") = upper('dim_clientes')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'stg_ventas' and upper("table_name") = upper('stg_ventas')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'RAW' and upper("table_schema") = upper('RAW')
+
+                    and 
+    "table_name" ilike 'raw_ventas' and upper("table_name") = upper('raw_ventas')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'RAW' and upper("table_schema") = upper('RAW')
+
+                    and 
+    "table_name" ilike 'raw_clientes' and upper("table_name") = upper('raw_clientes')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'STAGING' and upper("table_schema") = upper('STAGING')
+
+                    and 
+    "table_name" ilike 'dim_productos' and upper("table_name") = upper('dim_productos')
+
+                )
+            )
+        )
+        select *
+    from tables
+    join columns using ("table_database", "table_schema", "table_name")
+    order by "column_index"
+/* {"app": "dbt", "dbt_version": "1.11.11", "profile_name": "actividad04_dw", "target_name": "dev", "connection_name": "DB_VENTAS.information_schema"} */
+[0m14:51:40.981603 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:51:46.410178 [debug] [ThreadPool]: SQL status: SUCCESS 54 in 5.428 seconds
+[0m14:51:46.430735 [debug] [MainThread]: Wrote artifact CatalogArtifact to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\catalog.json
+[0m14:51:46.449111 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\manifest.json
+[0m14:51:46.451093 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\semantic_manifest.json
+[0m14:51:46.451093 [info ] [MainThread]: Catalog written to C:\Users\PC\Documents\Universidad\Inteligencia de negocios\AA\aa4\Actividad4_dbt_core\actividad04_dw\target\catalog.json
+[0m14:51:46.452076 [debug] [MainThread]: Command `dbt docs generate` succeeded at 14:51:46.452076 after 8.40 seconds
+[0m14:51:46.452076 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m14:51:46.453053 [debug] [MainThread]: Connection 'DB_VENTAS.information_schema' was left open.
+[0m14:51:46.453053 [debug] [MainThread]: On DB_VENTAS.information_schema: Close
+[0m14:51:46.739593 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CAC51880>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CD0D42C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000227CCBFBF80>]}
+[0m14:51:46.739593 [debug] [MainThread]: Flushing usage events
+[0m14:51:47.641100 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:00:47.586538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D32A6E6660>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D32889AFF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D32889ACF0>]}
+
+
+============================== 15:00:47.590080 | beead736-551c-4cb5-8d44-ffbaf7bad509 ==============================
+[0m15:00:47.590080 [info ] [MainThread]: Running with dbt=1.11.11
+[0m15:00:47.591061 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\PC\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt docs serve', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\PC\\Documents\\Universidad\\Inteligencia de negocios\\AA\\aa4\\Actividad4_dbt_core\\actividad04_dw\\logs'}
+[0m15:00:47.951316 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m15:00:47.952301 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m15:00:47.952301 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m15:00:48.147700 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'beead736-551c-4cb5-8d44-ffbaf7bad509', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D32D8A2BD0>]}
+[0m15:00:48.188395 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'beead736-551c-4cb5-8d44-ffbaf7bad509', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D32CDCAD20>]}
